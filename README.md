@@ -10,3 +10,9 @@ Student	Name	ID
 1	Ashraf	CSD241046
 2	Abdul Rasheed	CSD241025
 GitHub repository link: https://github.com/Ashraf-alle/pai-a1
+
+files
+README.md
+requirements.txt
+check_env.py
+students.csv
